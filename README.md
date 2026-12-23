@@ -42,4 +42,3 @@ Créer au fur et à mesure des modifications réelles au moins cinq commits sign
 4. `Ajout de la division et du contrôle division par zero`
 5. `Ajout de la documentation README`
 
-## Dépôt GitHub
