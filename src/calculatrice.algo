@@ -1,0 +1,67 @@
+VARIABLES
+  a EST_DU_TYPE NOMBRE
+  b EST_DU_TYPE NOMBRE
+  resultat EST_DU_TYPE NOMBRE
+  choix EST_DU_TYPE NOMBRE
+DEBUT_ALGORITHME
+  AFFICHER "=== CALCULATRICE ==="
+  AFFICHER "1 : Addition"
+  AFFICHER "2 : Soustraction"
+  AFFICHER "3 : Multiplication"
+  AFFICHER "4 : Division"
+  AFFICHER "Votre choix :"
+  LIRE choix
+  AFFICHER "Premier nombre :"
+  LIRE a
+  AFFICHER "Deuxieme nombre :"
+  LIRE b
+  SI (choix = 1) ALORS
+    DEBUT_SI
+      resultat PREND_LA_VALEUR a+b
+      AFFICHER "Resultat : "
+      AFFICHER resultat
+    FIN_SI
+  SINON
+    DEBUT_SINON
+      SI (choix = 2) ALORS
+        DEBUT_SI
+          resultat PREND_LA_VALEUR a-b
+          AFFICHER "Resultat : "
+          AFFICHER resultat
+        FIN_SI
+      SINON
+        DEBUT_SINON
+          SI (choix = 3) ALORS
+            DEBUT_SI
+              resultat PREND_LA_VALEUR a*b
+              AFFICHER "Resultat : "
+              AFFICHER resultat
+            FIN_SI
+          SINON
+            DEBUT_SINON
+              SI (choix = 4) ALORS
+                DEBUT_SI
+                  SI (b != 0) ALORS
+                    DEBUT_SI
+                      resultat PREND_LA_VALEUR a/b
+                      AFFICHER "Resultat : "
+                      AFFICHER resultat
+                    FIN_SI
+                  SINON
+                    DEBUT_SINON
+                      AFFICHER "Erreur : division par zero impossible."
+                    FIN_SINON
+                  FIN_SI
+                FIN_SI
+              SINON
+                DEBUT_SINON
+                  AFFICHER "Choix invalide."
+                FIN_SINON
+              FIN_SI
+            FIN_SINON
+          FIN_SINON
+        FIN_SINON
+      FIN_SINON
+    FIN_SINON
+  FIN_SI
+FIN_ALGORITHME
