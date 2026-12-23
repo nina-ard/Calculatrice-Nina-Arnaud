@@ -27,6 +27,13 @@ AlgoBox, Git et GitHub.
 3. Lancer l'algorithme dans AlgoBox.
 4. Choisir une opération (1 à 4), puis saisir les deux nombres demandés.
 
+## Exemples de tests
+- Addition : 5 + 3 = 8
+- Soustraction : 5 - 3 = 2
+- Multiplication : 5 * 3 = 15
+- Division : 6 / 3 = 2
+- Division par zéro : affichage d'un message d'erreur
+
 ## Étapes de commits
 Créer au fur et à mesure des modifications réelles au moins cinq commits significatifs :
 1. `Initialisation du projet`
