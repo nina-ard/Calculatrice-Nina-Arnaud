@@ -36,4 +36,3 @@ Créer au fur et à mesure des modifications réelles au moins cinq commits sign
 5. `Ajout de la documentation README`
 
 ## Dépôt GitHub
-**Lien de la release ou du tag final : À COMPLÉTER après publication sur ton compte GitHub.**
