@@ -42,3 +42,6 @@ Créer au fur et à mesure des modifications réelles au moins cinq commits sign
 4. `Ajout de la division et du contrôle division par zero`
 5. `Ajout de la documentation README`
 
+## Gestion des versions
+Le projet est suivi avec Git et GitHub. Les différentes étapes du développement sont enregistrées sous forme de commits afin de conserver un historique des modifications.
+
